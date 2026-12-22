@@ -73,6 +73,10 @@ jobs:
         run: |
           (cd paper && sha256sum -c SHA256SUMS)
           (cd input-mcss-19p && sha256sum -c SHA256SUMS)
+      - name: Check the tracked Lean source layout
+        working-directory: formal
+        run: |
+          python3 ../.github/scripts/check-lean-sources.py
       - name: Build the two exact Comparator modules
         working-directory: formal
         run: |
