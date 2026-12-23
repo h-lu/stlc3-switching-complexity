@@ -6,6 +6,8 @@
 
 [Read the 19-page preprint](paper/paper.pdf) · [Download the LaTeX source](paper/source.zip) · [Open the Lean formalization](formal/AllSolution.lean)
 
+**Palomar:** [PALOMAR-2026-12-23-000043 (v1) — Lean-verified registration of the registered switching-count statements](https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000043&version=1).
+
 ## The question
 
 Suppose a system can reach a neighborhood of its starting point no matter how
